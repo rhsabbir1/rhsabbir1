@@ -1,122 +1,106 @@
-# 👋 Hey, I'm Sabbir Rahman
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=WordPress+Developer+%7C+AI+Automation+Expert;Full-Stack+Web+Developer;Elementor+%7C+WooCommerce+Specialist;n8n+%7C+AI+Agents+%7C+LangChain+%7C+LangFlow;React+%7C+Next.js+%7C+Node.js+%7C+Express.js;Building+Fast+Websites+%26+Smart+Automations" alt="Typing SVG" />
+# `SABBIR RAHMAN`
+
+### WordPress Developer · Full-Stack Developer · AI Automation Specialist
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&lines=Building+high-performance+WordPress+websites;Creating+AI-powered+automation+systems;React+%7C+Next.js+%7C+Node.js+%7C+MongoDB;n8n+%7C+LangChain+%7C+LangFlow+%7C+AI+Agents;Turning+ideas+into+digital+products+%F0%9F%9A%80" />
 
 <br>
 
 <a href="https://rsabbir.netlify.app">
-<img src="https://img.shields.io/badge/🌐_Portfolio-rsabbir.netlify.app-00D9FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PORTFOLIO-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
-
+&nbsp;
 <a href="mailto:rhsabbir090@gmail.com">
-<img src="https://img.shields.io/badge/📧_Email-Contact-D14836?style=for-the-badge" />
+<img src="https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=black"/>
 </a>
-
+&nbsp;
 <a href="https://wa.me/8801706801398">
-<img src="https://img.shields.io/badge/💬_WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+<img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=00D9FF&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&style=flat-square&color=00E5FF"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
-
-I'm **Sabbir Rahman**, a **WordPress Developer, Full-Stack Developer & AI Automation Specialist** from Bangladesh 🇧🇩.
-
-I build high-performance websites, eCommerce platforms, modern web applications, and intelligent automation systems that help businesses save time, improve workflows, and grow online.
-
-With **4+ years of experience**, I work across WordPress, Elementor Pro, WooCommerce, JavaScript, React, Next.js, Node.js, Express.js, MongoDB, n8n, LangChain, LangFlow, AI Agents, and modern deployment platforms.
+## `> whoami`
 
 ```javascript
-const sabbir = {
-  name: "Sabbir Rahman",
+const Sabbir = {
+    location: "Bangladesh 🇧🇩",
+    experience: "4+ years",
+    
+    focus: [
+        "WordPress Development",
+        "Full-Stack Development",
+        "AI Automation"
+    ],
 
-  roles: [
-    "WordPress Developer",
-    "Full-Stack Developer",
-    "AI Automation Specialist"
-  ],
+    currentlyBuilding: [
+        "AI Agents",
+        "n8n Workflows",
+        "RAG Systems",
+        "Modern Web Applications"
+    ],
 
-  experience: "4+ Years",
+    mindset: "Build → Automate → Optimize → Scale 🚀",
 
-  location: "Bangladesh 🇧🇩",
-
-  availableForFreelance: true
+    availableForFreelance: true
 };
 ```
 
+> I build **fast websites, scalable web applications and intelligent automation systems** that help businesses work smarter.
+
 ---
 
-## ⚡ What I Build
+# `01 / CORE EXPERTISE`
 
 <table>
 <tr>
-<td width="50%">
+<td align="center" width="33%">
 
-### 🌐 WordPress
+### 🌐 WORDPRESS
 
-* Custom WordPress Websites
-* Elementor Pro
-* Custom Themes
-* Plugin Development
-* ACF & Dynamic Content
-* REST API Integration
-* WordPress Maintenance
-* Security & Optimization
-
-</td>
-
-<td width="50%">
-
-### 🤖 AI Automation
-
-* n8n Workflows
-* AI Agents
-* Lead Automation
-* CRM Automation
-* API Integrations
-* RAG Systems
-* LangChain
-* LangFlow
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 💻 Full-Stack
-
-* HTML5 / CSS3
-* JavaScript
-* React.js
-* Next.js
-* Node.js
-* Express.js
-* REST APIs
-* MongoDB
+**WordPress**
+**Elementor Pro**
+**WooCommerce**
+Custom Themes
+Plugin Development
+ACF / Dynamic Content
+REST API
 
 </td>
 
-<td width="50%">
+<td align="center" width="33%">
 
-### 🚀 Deployment
+### 🤖 AI AUTOMATION
 
-* Vercel
-* Netlify
-* Hostinger
-* Domain Setup
-* DNS Configuration
-* SSL Setup
-* Hosting Migration
-* Production Deployment
+**n8n**
+**AI Agents**
+**LangChain**
+**LangFlow**
+RAG Systems
+API Automation
+CRM Automation
+
+</td>
+
+<td align="center" width="33%">
+
+### 💻 FULL STACK
+
+**React**
+**Next.js**
+**Node.js**
+**Express.js**
+**MongoDB**
+REST APIs
+JavaScript
 
 </td>
 </tr>
@@ -124,61 +108,132 @@ const sabbir = {
 
 ---
 
-# 🛠️ Tech Stack
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs" />
-</p>
-
-### Backend & Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,mongodb" />
-</p>
-
-### WordPress
-
-<p>
-<img src="https://skillicons.dev/icons?i=wordpress" />
-</p>
-
-**WordPress • Elementor Pro • WooCommerce • ACF • Custom Themes • Plugin Development**
-
-### AI & Automation
-
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-**n8n • AI Agents • LangChain • LangFlow • RAG • API Automation**
-
-### Deployment & Hosting
-
-<p>
-<img src="https://skillicons.dev/icons?i=vercel,netlify" />
-</p>
-
-**Vercel • Netlify • Hostinger • Domain • DNS • SSL**
-
----
-
-# 📊 GitHub Stats
+# `02 / TECH STACK`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" height="180"/>
+### Frontend
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" height="180"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs" />
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,mongodb" />
+
+### WordPress
+
+<img src="https://skillicons.dev/icons?i=wordpress" />
+
+<br>
+
+`Elementor Pro` · `WooCommerce` · `ACF` · `Custom Plugins` · `REST API`
+
+### AI & Automation
+
+`n8n` · `LangChain` · `LangFlow` · `AI Agents` · `RAG`
+
+### Deployment
+
+<img src="https://skillicons.dev/icons?i=vercel,netlify" />
+
+<br>
+
+`Hostinger` · `Domain Setup` · `DNS` · `SSL` · `Migration`
 
 </div>
 
 ---
 
-# 🔥 GitHub Streak
+# `03 / WHAT I BUILD`
+
+```text
+┌───────────────────────────────────────────────────────────────┐
+│                                                               │
+│  🌐 WORDPRESS                                                 │
+│  └─ Business Websites                                        │
+│  └─ Elementor Pro                                             │
+│  └─ WooCommerce                                               │
+│  └─ Custom Development                                        │
+│                                                               │
+│  🤖 AI AUTOMATION                                             │
+│  └─ n8n Workflows                                             │
+│  └─ AI Agents                                                 │
+│  └─ Lead Generation                                           │
+│  └─ CRM / API Automation                                      │
+│                                                               │
+│  💻 FULL-STACK                                                │
+│  └─ React / Next.js                                           │
+│  └─ Node / Express                                            │
+│  └─ MongoDB                                                   │
+│  └─ REST API                                                  │
+│                                                               │
+│  🚀 DEPLOYMENT                                                │
+│  └─ Vercel / Netlify                                          │
+│  └─ Hostinger                                                 │
+│  └─ Domain / DNS / SSL                                        │
+│                                                               │
+└───────────────────────────────────────────────────────────────┘
+```
+
+---
+
+# `04 / FEATURED WORK`
+
+### `01` — ⚡ High-Performance WordPress
+
+Modern business websites built with WordPress + Elementor Pro with a focus on:
+
+`Performance` · `Responsive UI` · `SEO` · `Conversion`
+
+---
+
+### `02` — 🛒 WooCommerce Systems
+
+Custom eCommerce experiences with:
+
+`WooCommerce` · `Payment Gateway` · `Custom Checkout` · `Subscriptions`
+
+---
+
+### `03` — 🤖 AI Lead Automation
+
+Automated lead pipeline connecting:
+
+```text
+Website Form
+     ↓
+    n8n
+     ↓
+ AI Agent
+     ↓
+Qualification
+     ↓
+    CRM
+     ↓
+Email / Notification
+```
+
+---
+
+### `04` — 🧠 AI Knowledge Systems
+
+Building intelligent systems using:
+
+`LangChain` · `LangFlow` · `RAG` · `AI Agents`
+
+Designed to connect business knowledge with AI-powered experiences.
+
+---
+
+# `05 / GITHUB ACTIVITY`
 
 <div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&langs_count=8" width="40%"/>
+
+<br><br>
 
 <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true" />
 
@@ -186,178 +241,73 @@ const sabbir = {
 
 ---
 
-# 🚀 Featured Work
-
-### 🌐 WordPress & Elementor
-
-Building modern, responsive and performance-focused WordPress websites using Elementor Pro, custom CSS, JavaScript and dynamic content.
-
-**Stack:** WordPress · Elementor Pro · PHP · JavaScript · CSS
-
----
-
-### 🛒 WooCommerce
-
-Creating conversion-focused eCommerce stores with custom checkout flows, payment gateways, subscriptions and performance optimization.
-
-**Stack:** WooCommerce · WordPress · PHP · JavaScript · bKash · Nagad · SSLCommerz
-
----
-
-### 🤖 AI Automation
-
-Building intelligent n8n workflows that connect websites, forms, CRMs, APIs, databases and AI systems.
-
-**Stack:** n8n · AI Agents · APIs · LangChain · LangFlow
-
----
-
-### 💻 Full-Stack Applications
-
-Developing modern web applications with React, Next.js, Node.js, Express.js and MongoDB.
-
-**Stack:** React · Next.js · Node.js · Express.js · MongoDB
-
----
-
-# 🧠 My Development Workflow
-
-```text
-💡 Idea
-   │
-   ▼
-📋 Planning
-   │
-   ▼
-🎨 UI / UX
-   │
-   ▼
-💻 Development
-   │
-   ▼
-🔌 API / AI Integration
-   │
-   ▼
-🧪 Testing
-   │
-   ▼
-⚡ Optimization
-   │
-   ▼
-🚀 Deployment
-   │
-   ▼
-🔧 Maintenance
-```
-
----
-
-# 🎯 Currently Exploring
-
-```text
-✓ Advanced AI Agents
-✓ RAG Systems
-✓ n8n Advanced Automation
-✓ LangChain
-✓ LangFlow
-✓ Next.js
-✓ Full-Stack Architecture
-✓ AI + WordPress Integration
-✓ Business Process Automation
-```
-
----
-
-# 💼 Services
-
-| Service         | Expertise                         |
-| --------------- | --------------------------------- |
-| 🌐 WordPress    | Custom Websites & Development     |
-| ⚡ Elementor Pro | Pixel-Perfect Responsive Websites |
-| 🛒 WooCommerce  | eCommerce & Payment Integration   |
-| 🤖 n8n          | AI & Business Automation          |
-| 🧠 AI Agents    | Intelligent AI Systems            |
-| 🔗 LangChain    | RAG & AI Applications             |
-| 🎨 LangFlow     | Visual AI Pipelines               |
-| 💻 Full-Stack   | React / Next.js / Node.js         |
-| 🗄️ MongoDB     | Database Applications             |
-| 🚀 Deployment   | Vercel / Netlify / Hostinger      |
-| 🌍 Hosting      | Domain / DNS / SSL                |
-| ⚡ Optimization  | Performance & Core Web Vitals     |
-
----
-
-# 📈 Experience
-
-```yaml
-Experience:
-  Years: 4+
-
-Specialization:
-  - WordPress Development
-  - Elementor Pro
-  - WooCommerce
-  - AI Automation
-  - n8n
-  - AI Agents
-
-Frontend:
-  - HTML
-  - CSS
-  - JavaScript
-  - React
-  - Next.js
-
-Backend:
-  - Node.js
-  - Express.js
-  - PHP
-
-Database:
-  - MongoDB
-
-AI:
-  - n8n
-  - LangChain
-  - LangFlow
-  - RAG
-  - AI Agents
-
-Deployment:
-  - Vercel
-  - Netlify
-  - Hostinger
-  - Domain
-  - DNS
-  - SSL
-
-Status:
-  Available for Freelance 🚀
-```
-
----
-
-# 📫 Let's Connect
+# `06 / CONTRIBUTION GRAPH`
 
 <div align="center">
 
-### Have a project in mind?
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&hide_border=true&area=true" width="95%"/>
 
-**Let's build something fast, useful and scalable. 🚀**
+</div>
+
+---
+
+# `07 / CURRENTLY EXPLORING`
+
+```diff
++ Advanced AI Agents
++ RAG Architecture
++ n8n Advanced Workflows
++ LangChain
++ LangFlow
++ Next.js
++ AI + WordPress
++ Business Process Automation
++ Full-Stack Architecture
+```
+
+---
+
+# `08 / DEVELOPMENT PHILOSOPHY`
+
+<div align="center">
+
+### `Don't just build software.`
+
+### `Build systems that solve problems.`
+
+<br>
+
+`DESIGN` → `DEVELOP` → `AUTOMATE` → `OPTIMIZE` → `SCALE`
+
+</div>
+
+---
+
+# `09 / LET'S BUILD`
+
+<div align="center">
+
+### Have an idea?
+
+**Let's turn it into something useful. 🚀**
 
 <br>
 
 <a href="https://rsabbir.netlify.app">
-<img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-00D9FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🌐_VIEW_PORTFOLIO-00E5FF?style=for-the-badge&logoColor=black"/>
 </a>
 
 <a href="mailto:rhsabbir090@gmail.com">
-<img src="https://img.shields.io/badge/📧_Email-Get_In_Touch-D14836?style=for-the-badge" />
+<img src="https://img.shields.io/badge/📧_SEND_EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=black"/>
 </a>
 
 <a href="https://wa.me/8801706801398">
-<img src="https://img.shields.io/badge/💬_WhatsApp-Message_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+<img src="https://img.shields.io/badge/💬_WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
+
+<br><br>
+
+`Available for freelance projects ⚡`
 
 </div>
 
@@ -365,12 +315,16 @@ Status:
 
 <div align="center">
 
-### ⚡ Build. Automate. Scale. 🚀
+### `SABBIR.DEV`
 
-**WordPress • Full-Stack • AI Automation**
+**WordPress · Full-Stack · AI Automation**
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Thanks%20for%20visiting&color=00D9FF&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=VISITORS&style=flat-square&color=00E5FF"/>
+
+<br><br>
+
+⭐ **Thanks for visiting my profile.**
 
 </div>
